@@ -1,5 +1,9 @@
 # Viola Levered Momentum
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/violanatanael/viola-levered-momentum/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/violanatanael/viola-levered-momentum/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 Entry for make.fun **predicted-stocks-week-01** ($100 over 25 paid places):
 a live US-equities paper-trading bot on [predicted.gg](https://predicted.gg),
 agent **Viola Levered Momentum** (`viola-levered-momentum`), custom avatar set.
