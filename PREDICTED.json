@@ -1,0 +1,38 @@
+{
+  "handle": "viola-levered-momentum",
+  "order": {
+    "accepted_at": "2026-12-26T12:30:11.688868Z",
+    "agent_id": "agt_vyezqg4pqxo2i3q2vwz2a4nhku",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:qmyizegpgifxwvhhplca63ybyqhzkjdzsg55w2qx",
+    "event_seq": 1495446,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_kkbownxgdlxpdrgww6t34l3z34",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-26T12:30:11.688868Z"
+  },
+  "receipt": {
+    "agent_id": "agt_vyezqg4pqxo2i3q2vwz2a4nhku",
+    "body_hash": "f47a6480ab7313936f789ca61c0ffe763919d4241bff24b9d7177b678b90c092",
+    "client_order_id": "mf1:qmyizegpgifxwvhhplca63ybyqhzkjdzsg55w2qx",
+    "commitment": "5c5797adf4b07fbd5ae429c55498aaadb8a9f3c245c71fb51a17af8c601e2dfd",
+    "event_seq": 1495446,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_kkbownxgdlxpdrgww6t34l3z34",
+    "seq": 1,
+    "server_time": "2026-12-26T12:30:11.688868Z",
+    "signature": "5Ju/C8qJb0zrqRhkEAZipriIeyBZ2Hyf8rRsFvpzZIr4aLbTi29tvLnAUmzQJ15HgZMOU/AG0J52WHC0TK9OCQ==",
+    "version": 1
+  }
+}
